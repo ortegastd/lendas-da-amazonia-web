@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#080e0d">
+<title>Lendas da Amazônia</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main id="palco" aria-label="Lendas da Amazônia">
+  <canvas id="jogo" width="960" height="720" aria-label="Jogo Lendas da Amazônia" tabindex="0" hidden></canvas>
+  <div id="controles" hidden>
+    <button id="musica" type="button" title="Música (M)" aria-label="Alternar música" aria-pressed="false" hidden>♫</button>
+    <button id="tela-cheia" type="button" title="Tela cheia (F11)" aria-label="Alternar tela cheia">⛶</button>
+  </div>
+  <p id="girar" hidden>Gire o aparelho para jogar melhor</p>
+  <section id="carregamento" role="status" aria-live="polite">
+    <h1>Lendas da Amazônia</h1>
+    <p id="mensagem">Carregando o jogo…</p>
+    <progress id="progresso" max="100" value="0"></progress>
+    <p id="porcentagem">0%</p>
+    <button id="comecar" type="button" hidden>Toque para começar</button>
+    <button id="recarregar" type="button" hidden>Recarregar</button>
+  </section>
+</main>
+<script src="./main.js" defer></script>
+</body>
+</html>

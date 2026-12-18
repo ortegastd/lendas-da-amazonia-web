@@ -1,0 +1,61 @@
+LENDAS DA AMAZÔNIA — JOGO EDUCATIVO | NAP 2
+UFRA — Campus Capitão Poço — Sistemas de Informação, 2026
+Equipe: Heloiza Marques de Oliveira, Daniel Jefite Camara e Silva,
+Thiago Ortega Oliveira Coelho.
+
+COMO JOGAR NO WINDOWS
+1. Extraia TODO o arquivo ZIP (não execute o jogo dentro do ZIP).
+2. Entre na pasta Lendas_da_Amazonia.
+3. Dê dois cliques no arquivo JOGAR.bat.
+   É necessário Python 3.10 ou superior. O iniciador verifica a
+   biblioteca Pillow e tenta instalá-la, se necessário (internet).
+4. Clique em JOGAR. A janela pode ser redimensionada.
+
+Alternativa pelo VS Code:
+- Abra a pasta Lendas_da_Amazonia (Arquivo > Abrir pasta).
+- Abra o terminal integrado e execute:
+    python -m pip install -r requirements.txt
+    python jogo.py
+- O comando "py -3" pode substituir "python" no Windows.
+- Não mova a pasta assets, pois ela contém as imagens, fontes e áudio.
+
+CONTROLES
+Mouse: escolher alternativas e navegar pelos botões.
+A/B/C ou 1/2/3: escolher alternativa.
+Enter ou Espaço: avançar (quando o botão estiver disponível).
+R: reler a história durante o quiz.
+S: ouvir o assobio da Matinta, quando disponível.
+F11: ligar/desligar tela cheia. Esc: sair da tela cheia.
+
+REGRAS
+São 4 fases (Curupira, Iara, Boto-cor-de-rosa e Matinta Perera).
+Leia a narrativa e responda três perguntas por fase.
+Cada resposta correta soma 10 pontos; erro não desconta pontos.
+Após responder, aparecem a correção e uma explicação, e as alternativas
+ficam desativadas. Reler não modifica a resposta nem a pontuação.
+Total de 12 perguntas, máximo de 120 pontos.
+O resultado final mostra acertos, pontos e acertos por fase.
+Na Matinta, a legenda fornece a pista mesmo sem áudio.
+Jogar novamente reinicia o jogo sem manter o placar anterior.
+
+ARQUIVOS
+jogo.py: interface, imagens, controles e som.
+logica.py: fluxo, bloqueio de resposta repetida e pontuação.
+conteudo.py: histórias, questões, alternativas e explicações.
+testar.py: testes automatizados; execute "python testar.py".
+assets/: artes pixel art originais da equipe, adaptadas para o jogo,
+fonte DejaVu Sans Mono (licença inclusa) e assobio sintetizado.
+previas/: imagens das telas para referência, não necessárias para jogar.
+
+NOTA SOBRE A ADAPTAÇÃO
+O projeto conserva o conteúdo e a mecânica do relatório
+Relatorio_Lendas_da_Amazonia_NAP2.pdf. A tecnologia foi substituída
+pelo Python com Tkinter (biblioteca gráfica padrão da maioria das
+instalações do Python para Windows) e Pillow (manipulação de imagens).
+As histórias e alternativas são textos programáticos, garantindo os
+acentos e a exatidão do conteúdo; a fonte das narrativas é monoespaçada
+DejaVu Sans Mono, não a fonte exata Pixel do Scratch.
+Os títulos, cenários, personagens, molduras e pegadas são as artes
+já trabalhadas, com recorte, ajustes de escala e transparência.
+O assobio foi criado por síntese de áudio e não usa gravação externa.
+O jogo funciona offline após a instalação da dependência.
